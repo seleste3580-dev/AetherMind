@@ -121,7 +121,7 @@ Softmax --> Prediction
 # Internal Codebase Architecture
 
 ```mermaid
-graph TD
+flowchart TD
 
 lib["lib.rs"]
 
